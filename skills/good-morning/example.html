@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bom dia · segunda, 30 nov</title>
+<style>
+  :root{--wash:#F9F9F7;--bg:#FCFCFB;--ink:#2E2C27;--soft:#6B6A63;--grey:#B4B3A8;--hair:#E4E3DC;--hl:#FFE37A;--clay:#C6613F}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"Segoe UI",Roboto,sans-serif}
+  .band{padding:48px 24px}
+  .band.top{background:var(--wash);border-bottom:1px solid #E1E1DF}
+  .wrap{max-width:860px;margin:0 auto}
+  .date{color:var(--soft);font-size:13px;letter-spacing:.02em}
+  h1{font:600 38px/1.2 Georgia,"Times New Roman",serif;margin:6px 0 18px;letter-spacing:-.01em}
+  .weather{display:flex;align-items:center;gap:14px;color:var(--soft)}
+  .weather svg{flex:none}
+  .weather b{color:var(--ink);font-weight:600}
+  h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 18px}
+  /* timeline */
+  .day{position:relative;margin:28px 0 0;padding:0;list-style:none}
+  .day::before{content:"";position:absolute;left:131px;top:8px;bottom:8px;border-left:2px solid var(--ink);border-radius:2px}
+  .step{display:grid;grid-template-columns:112px 40px 1fr;align-items:start;padding:10px 0}
+  .time{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;padding-top:1px}
+  .dot{justify-self:center;width:14px;height:14px;border-radius:50%;background:var(--ink);margin-top:4px;position:relative;z-index:1;box-shadow:0 0 0 4px var(--wash)}
+  .step.free .dot{background:var(--wash);border:2px dashed var(--grey);box-shadow:0 0 0 4px var(--wash)}
+  .step.free .time,.step.free .what{color:var(--soft)}
+  .what strong{font-weight:600}
+  .what .note{display:block;color:var(--soft);font-size:14px}
+  .must strong{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);padding:0 2px}
+  .shape{margin-top:18px;color:var(--soft);border-top:1px solid var(--hair);padding-top:14px}
+  /* lists */
+  .group{margin-bottom:34px}
+  ol.items{list-style:none;margin:0;padding:0;counter-reset:n}
+  ol.items li{counter-increment:n;display:grid;grid-template-columns:28px 1fr;padding:8px 0;border-bottom:1px solid var(--hair)}
+  ol.items li::before{content:counter(n);color:var(--grey);font-variant-numeric:tabular-nums}
+  ol.items li:last-child{border-bottom:0}
+  .items b{font-weight:600}
+  .items span{display:block;color:var(--soft);font-size:14px}
+  .wait{color:var(--soft)}
+  @media (max-width:640px){
+    .band{padding:32px 18px}
+    h1{font-size:29px}
+    .day::before{left:85px}
+    .step{grid-template-columns:70px 32px 1fr}
+    .time{font-size:13px}
+  }
+</style>
+</head>
+<body>
+<section class="band top">
+  <div class="wrap">
+    <div class="date">Segunda · 30 de novembro de 2026</div>
+    <h1>A manhã é de aulas, a tarde é tua até ao treino.</h1>
+    <div class="weather">
+      <svg width="54" height="40" viewBox="0 0 54 40" aria-hidden="true">
+        <path d="M14 27c-5 0-8-3-8-7s3.5-7 8-6.5C15.5 8 20 5 25.5 5c6.5 0 11 4.5 11.5 10.5 4.5 0 8 3 8 6.5s-3 5-7 5Z" fill="none" stroke="#2E2C27" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M17 32l-2 5M26 32l-2 5M35 32l-2 5" stroke="#C6613F" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div><b>9° – 14°</b> · Gondomar · chuva fraca a partir das 15h (70%). Guarda-chuva para a volta do ISEP.</div>
+    </div>
+    <ol class="day">
+      <li class="step must"><div class="time">09:00–11:00</div><div class="dot"></div><div class="what"><strong>SINF2 · aula TP</strong><span class="note">ISEP, B105</span></div></li>
+      <li class="step must"><div class="time">11:00–12:30</div><div class="dot"></div><div class="what"><strong>PPL · reunião de grupo</strong><span class="note">Preparar a apresentação de quinta</span></div></li>
+      <li class="step free"><div class="time">12:30–14:10</div><div class="dot"></div><div class="what">Livre · 1h40<span class="note">Almoço e volta para casa</span></div></li>
+      <li class="step free"><div class="time">14:10–18:00</div><div class="dot"></div><div class="what">Livre · 3h50<span class="note">O bloco maior do dia</span></div></li>
+      <li class="step"><div class="time">18:30–20:00</div><div class="dot"></div><div class="what"><strong>Treino</strong><span class="note">Ginásio</span></div></li>
+    </ol>
+    <p class="shape">Duas coisas obrigatórias de manhã, depois quase quatro horas seguidas sem nada marcado.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="group">
+      <h2>Precisa de ti</h2>
+      <ol class="items">
+        <li><div><b>Enviar a tua parte do relatório de PPL</b><span>O colega de grupo pediu no email de ontem à noite, até quarta às 23:59.</span></div></li>
+        <li><div><b>Responder ao professor de SINF2 sobre a defesa</b><span>Email de sexta: escolher entre dia 4 ou 7 de dezembro.</span></div></li>
+      </ol>
+    </div>
+    <div class="group">
+      <h2>Bom saber</h2>
+      <ol class="items">
+        <li><div><b>Notas do mini-teste de SINF1 publicadas</b><span>Aviso no Moodle, sábado à tarde.</span></div></li>
+        <li><div><b>Encomenda a caminho</b><span>Entrega prevista para amanhã.</span></div></li>
+      </ol>
+    </div>
+    <p class="wait">Pode esperar: +7 newsletters e promoções.</p>
+  </div>
+</section>
+</body>
+</html>

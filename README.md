@@ -11,6 +11,7 @@ I'm a software engineering student. These skills are how I work with AI agents: 
 | [`real-engineer-workflow`](skills/real-engineer-workflow/SKILL.md) | Runs a whole project or feature as **grill → spec → vertical-slice tickets → TDD → review → retro**, in *learning mode*: the agent asks for my reasoning before it gives its own, so I learn the decisions instead of just accepting them. |
 | [`handoff`](skills/handoff/SKILL.md) | Ends a session with a note that a fresh session, or a friend, can continue from: where we stopped, the exact next steps and the decisions, plus a **what I learnt** section with the session's main themes that I can come back to later. Run it with `/handoff`. |
 | [`sttp`](skills/sttp/SKILL.md) | **Straight to the point.** Reorders a reply so the answer comes first in one or two lines, then the most important supporting detail, then the rest. Nothing is cut, only reordered. Manual only: `/sttp <question>`. |
+| [`good-morning`](skills/good-morning/SKILL.md) | My daily start routine, in order: an **inbox briefing** with the day's weather and **today's Google Calendar**, handed over as **one HTML page** that shows the day step by step ([example](skills/good-morning/example.html)), then it asks whether to draw the day's **Miro board** (carrying over yesterday's unfinished tasks, in my sketchbook + bullet-journal style). Manual only: `/good-morning`. |
 
 ## Agents
 
