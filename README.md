@@ -10,6 +10,7 @@ I'm a software engineering student. These skills are how I work with AI agents: 
 |---|---|
 | [`real-engineer-workflow`](skills/real-engineer-workflow/SKILL.md) | Runs a whole project or feature as **grill → spec → vertical-slice tickets → TDD → review → retro**, in *learning mode*: the agent asks for my reasoning before it gives its own, so I learn the decisions instead of just accepting them. |
 | [`handoff`](skills/handoff/SKILL.md) | Ends a session with a note that a fresh session, or a friend, can continue from: where we stopped, the exact next steps and the decisions, plus a **what I learnt** section with the session's main themes that I can come back to later. Run it with `/handoff`. |
+| [`sttp`](skills/sttp/SKILL.md) | **Straight to the point.** Reorders a reply so the answer comes first in one or two lines, then the most important supporting detail, then the rest. Nothing is cut, only reordered. Manual only: `/sttp <question>`. |
 
 ## Agents
 
