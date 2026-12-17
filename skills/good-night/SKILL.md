@@ -37,7 +37,7 @@ Reply with a short line on what tomorrow already holds, then **one table**:
 **Building rules:**
 - **Ranges, always:** every block has a start and an end (`14:30-16:30`), never just a start time.
 - **Fixed events first**, exactly as they are. Plan around them.
-- **Wake-up and morning routine:** at the time I say; on a free day, default about 10:00, with a 1 h morning routine right after. The routine keeps changing, so the block holds whatever version I'm on.
+- **Wake-up and morning routine:** at the time I say; on a free day, default about 10:00, with a morning routine of about 1h15 right after. The routine keeps changing, so plan it step by step every night (see *Morning routine* below).
 - **Most important focus block in the morning**, right after the routine, when I'm fresh. Focus blocks are 1h30-2h; leave a 30 min buffer after the main one.
 - **Meals, every day:** lunch `13:00-14:00`, snack around `16:30` (30 min), dinner `20:00-21:00`, unless my details or a fixed event say otherwise. Never forget the snack.
 - **Exercise:** one block a day. Outdoors (walk, run) only if it will be dry then; if it rains, swap it for a home workout or drop it, and say which.
@@ -46,6 +46,18 @@ Reply with a short line on what tomorrow already holds, then **one table**:
 - **Tasks, not events:** anything with no fixed time, or under about 30 min of admin (update LinkedIn, send a file), is a **task**. List tasks under the table, not as rows.
 - **No job applications or offers** unless they're curricular internships.
 - **Stop at the "Sleep" block.** It's where I plan the next day and go to bed; don't plan past it.
+
+### Morning routine
+Under the table (after the tasks), plan the morning routine block step by step, as a small table: time range, step, why. By default, in this order:
+1. **Up:** glass of water, open the blinds (about 5 min). Daylight, even on a rainy day, tells the body the day has started.
+2. **Heater on, then mobility:** switch the bathroom heater on and do about 5 min of mobility (hips, ankles, shoulders) while it warms up.
+3. **Shower and get dressed** in day clothes: at least 25 min. Never squeeze this step.
+4. **Breakfast + `/good-morning` + the Miro board, in one block** of about 30 min: I read the day page over breakfast and draw the board right after, still at the table.
+5. **Set up the first focus block** (about 10 min): open the project and the editor, water nearby, phone in another room, so the focus block starts with work.
+
+The rule that goes with it: until `/good-morning` has run, the phone is only an alarm.
+
+Fit it to tomorrow: when the morning is short (an early class, a fixed event), keep the shower and breakfast and cut mobility and setup first. If I change a step, use my version.
 
 End the reply with one question, in a paragraph of its own: **do I want this in my Google Calendar?** In Claude Code, use the question tool; in chat, ask in plain text and stop. Do nothing on the calendar until I answer.
 
@@ -69,7 +81,7 @@ If I ask for changes, apply them and show only the rows that changed (plus anyth
   | Tasks | no fixed time | `7` | Peacock |
   | Deadlines | submissions, due dates | `11` | Tomato |
 
-- **Descriptions** (HTML): `<b>Objetivo</b>` (what the block is for, one line) and `<b>Notas</b>` (what to prepare, what gives way if a pending meeting lands here, anything I said about it). Meals and free blocks get one line or nothing.
+- **Descriptions** (HTML): `<b>Objetivo</b>` (what the block is for, one line) and `<b>Notas</b>` (what to prepare, what gives way if a pending meeting lands here, anything I said about it). Meals and free blocks get one line or nothing. The **morning routine** block's description holds the step-by-step routine from Step 2 (one line per step with its time range, then the phone rule), so I can follow it from the calendar in the morning.
 - **Reminders:** popup 10 min before focus and exercise blocks, 5 min before the morning routine; none on meals and free blocks (`useDefaultReminders: false` with no override).
 - **Availability:** free blocks and tasks are `free`, everything else `busy`.
 - **Tasks:** with a Google Tasks tool, create them there for tomorrow. Otherwise one all-day event per task, `📝 Tarefa: <name>`, colour Peacock, free, with the steps as bullets in the description. Say in one line which of the two you used.
