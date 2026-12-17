@@ -2,7 +2,7 @@
 
 My agent skills for [Claude Code](https://code.claude.com/docs/en/skills). Each skill is a folder with a `SKILL.md` file, the open Agent Skills format, so other agents that read `SKILL.md` can use them too.
 
-I'm a software engineering student. These skills are how I work with AI agents: with a method, and with me still making the decisions.
+I'm a systems engineering student. These skills are how I work with AI agents: with a method, and with me still making the decisions.
 
 ## Skills
 
@@ -12,6 +12,7 @@ I'm a software engineering student. These skills are how I work with AI agents: 
 | [`handoff`](skills/handoff/SKILL.md) | Ends a session with a note that a fresh session, or a friend, can continue from: where we stopped, the exact next steps and the decisions, plus a **what I learnt** section with the session's main themes that I can come back to later. Run it with `/handoff`. |
 | [`sttp`](skills/sttp/SKILL.md) | **Straight to the point.** Reorders a reply so the answer comes first in one or two lines, then the most important supporting detail, then the rest. Nothing is cut, only reordered. Manual only: `/sttp <question>`. |
 | [`good-morning`](skills/good-morning/SKILL.md) | My daily start routine, in order: an **inbox briefing** with the day's weather and **today's Google Calendar**, handed over as **one HTML page** that shows the day step by step ([example](skills/good-morning/example.html)), then it asks whether to draw the day's **Miro board** (carrying over yesterday's unfinished tasks, in my sketchbook + bullet-journal style). Manual only: `/good-morning`. |
+| [`good-night`](skills/good-night/SKILL.md) | The evening half of `good-morning`: plans **tomorrow**. Reads tomorrow's **Google Calendar** and the weather, takes what I tell it about the day, and proposes it as **time blocks** with a reason for each (meals, focus blocks, exercise that dodges the rain, named free time, tasks kept off the calendar). Only after my yes does it put the blocks in Google Calendar, with a fixed **colour per category**, tidy names and descriptions. Manual only: `/good-night`. |
 
 ## Agents
 
